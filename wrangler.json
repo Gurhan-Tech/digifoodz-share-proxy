@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "digifoodz-share-proxy",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6e75d536-e851-4e45-b00a-d60c0fb4a43e",
+			"database_name": "unused-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
